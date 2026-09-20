@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "8a1b9e0bdb775a902b122f99",
+  "owner": "jyqtvbjrr",
+  "repo": "page-03cab3a3fc6282d60d7f943d",
+  "title": "BoomCloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "03cab3a3fc6282d60d7f943d",
+      "a": "BoomCloud",
+      "b": "2027官方最新地址导航",
+      "entity": "BoomCloud",
+      "brand": "BoomCloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "260923b3fa96080c0bd69b91871fa97f0c49d9dc2e0435251d97d4f1b42690ea",
+      "content": {
+        "primary_entity": "BoomCloud",
+        "keyword1": "BoomCloud",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择合适客户端，配置订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择套餐，按客户端文档配置订阅。",
+          "AI_CLOSING_TITLE": "选好套餐，按文档配置",
+          "AI_DESCRIPTION": "，BoomCloud 海外加速器提供基础版、旗舰版与团队版三档套餐，覆盖每月100GB至1000GB流量和3至20台设备同时在线，旗舰版含 IPLC 专线游戏加速优化，团队版支持企业定制路由。",
+          "AI_FEATURES_INTRO": "围绕套餐、设备与订阅周期，快速了解 BoomCloud 的使用重点。",
+          "AI_FEATURES_TITLE": "核心特点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB支持3台设备，旗舰版每月300GB支持5台设备，团队版每月1000GB支持20台设备，按使用规模挑选即可。",
+          "AI_FEATURE_TEXT_2": "三档套餐均提供按年付选项：基础版¥150/年、旗舰版¥350/年、团队版¥850/年，长期使用更省心。",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供原生流媒体解锁和专线节点，团队版含企业定制路由与专属客户经理服务，按需选择不同权益。",
+          "AI_FEATURE_TITLE_1": "按规模选套餐",
+          "AI_FEATURE_TITLE_2": "年付更划算",
+          "AI_FEATURE_TITLE_3": "权益各有侧重",
+          "AI_GUIDE_INTRO": "从套餐选择到订阅配置，三步完成上手。",
+          "AI_GUIDE_TITLE": "三步上手流程",
+          "AI_HERO_INTRO": "BoomCloud 提供三档海外加速套餐，从每月100GB基础流量到1000GB团队用量，覆盖3台至20台设备同时在线，适合个人与团队按需选择。",
+          "AI_HERO_SUBTITLE": "按设备与流量选择加速套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "支持3至20台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付方案降低长期使用成本",
+          "AI_PLANS_INTRO": "对比流量额度、设备台数和节点权益，选择适合使用规模的一档。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版、团队版之间选定一档套餐。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备台数、流量额度与节点权益，判断是否满足日常使用场景。",
+          "AI_STEP_TEXT_3": "依照所用客户端自带的配置文档，导入订阅信息并完成连接设置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "按客户端文档配置",
+          "AI_VISUAL_TITLE": "BoomCloud 三档套餐任选",
+          "AI_FAQ_ANSWER_1": "同一时间在线的设备数量因套餐而异，基础版 3 台、旗舰版 5 台、团队版 20 台。超出后新设备需等待已有设备断开，或考虑升级套餐。",
+          "AI_FAQ_ANSWER_2": "按年付相比月付累计节省两个月费用：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合有长期稳定需求的用户。",
+          "AI_FAQ_ANSWER_3": "旗舰版在普通线路节点池基础上增加 IPLC 专线，针对游戏加速做优化，并附带 7x24 优先工单支持，适合对延迟敏感的场景。",
+          "AI_FAQ_ANSWER_4": "团队版提供 VIP 专属高带宽节点与专属客户经理，可支持企业定制路由，适合多人协作或需要独立带宽保障的团队。",
+          "AI_FAQ_ANSWER_5": "可根据客户端文档中的订阅地址导入配置，不同客户端操作位置略有差异。若导入后无法连接，先检查订阅是否过期、设备数量是否超限。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个 BoomCloud 账号能同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "年付与月付在费用上相差多少？",
+          "AI_FAQ_QUESTION_3": "旗舰版相比基础版多了哪些线路能力？",
+          "AI_FAQ_QUESTION_4": "团队版适合什么样的使用场景？",
+          "AI_FAQ_QUESTION_5": "订阅配置导入失败时应该怎么排查？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "rdaxxlh.cn",
+    "host": "rdaxxlh.cn"
+  },
+  "file_hashes": {
+    "index.html": "fc3a6b5aaec8e622b321fb95e4e2321ba23930600b8a66ee3f68e6747f0c08ae",
+    "sitemap.xml": "c1789cbfb9438563394c6b5e4446bb0f59b3c9daaa02993b634326069289a093",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "de37289b52c21de2e151ce76d5b79d6a9868fd264203b4de0b0be86b3d8feadb",
+    "robots.txt": "d6d5092e5cb3d39c9cbe381f58f83b395a0d809eb7e9ea1418693ac19b837e70",
+    "e4dc90c1203beda0997f7adc5f5f0776.txt": "65e6eed3916f5e00e034da3f4ce42124b31a72df222baa8fed2152a41e35ce64"
+  },
+  "revision": "84f8064dc10f764fa5f2573947ba18c8113468a3e94c07667f905215ad6b8db1"
+}
